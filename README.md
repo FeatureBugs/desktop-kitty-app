@@ -13,8 +13,9 @@ Du brauchst Windows 10 oder 11 (64 Bit), sonst nichts. Administratorrechte sind 
 
 ## Bedienen
 
-- **Maus an die kleine Lasche am Bildschirmrand:** Hier ist alles drin: Kissen, Näpfe, Leckerli und Spielzeug, das Menü jeder Katze, die Einstellungen (Zahnrad) und Beenden.
+- **Maus an die kleine Lasche am Bildschirmrand:** Hier ist alles drin: Kissen, Näpfe, Leckerli, Spielzeug und der Kleiderschrank, das Menü jeder Katze, die Einstellungen (Zahnrad) und Beenden.
 - **Katze anfassen:** streicheln, hochheben und werfen.
+- **Anziehen:** Mütze, Brille oder Pulli im Kleiderschrank anklicken oder auf die Katze ziehen. Noch ein Klick zieht sie wieder aus.
 - **In den Einstellungen:** ob sie der Maus folgt, auf deine Klicks haut und mitzieht, wenn du etwas ziehst. Dort ziehen auch weitere Katzen ein.
 - **Symbol unten rechts bei der Uhr:** Pause und Beenden, falls du das Menü ausgeblendet hast.
 
