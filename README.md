@@ -1,6 +1,6 @@
 # Schnurri
 
-Eine kleine Katze für deinen Windows-Desktop. Sie läuft der Maus hinterher, spielt, frisst, schläft und sitzt gern auf der Taskleiste.
+Bis zu drei kleine Katzen für deinen Windows-Desktop. Sie laufen der Maus hinterher, spielen, fressen, schlafen, kuscheln miteinander und sitzen gern auf der Taskleiste.
 
 ## Installieren
 
@@ -13,9 +13,10 @@ Du brauchst Windows 10 oder 11 (64 Bit), sonst nichts. Administratorrechte sind 
 
 ## Bedienen
 
-- **Katze anklicken:** Menü mit Spielen und dem, was sie gerade tun soll. Das Zahnrad öffnet die Einstellungen.
-- **Maus an den Bildschirmrand zum kleinen Inventar:** Kissen, Näpfe, Leckerli und Spielzeug.
-- **Symbol unten rechts bei der Uhr:** Pause und Beenden.
+- **Maus an die kleine Lasche am Bildschirmrand:** Hier ist alles drin: Kissen, Näpfe, Leckerli und Spielzeug, das Menü jeder Katze, die Einstellungen (Zahnrad) und Beenden.
+- **Katze anfassen:** streicheln, hochheben und werfen.
+- **In den Einstellungen:** ob sie der Maus folgt, auf deine Klicks haut und mitzieht, wenn du etwas ziehst. Dort ziehen auch weitere Katzen ein.
+- **Symbol unten rechts bei der Uhr:** Pause und Beenden, falls du das Menü ausgeblendet hast.
 
 ## Updates
 
