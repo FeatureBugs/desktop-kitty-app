@@ -1,6 +1,6 @@
 # Schnurri
 
-Bis zu drei kleine Katzen für deinen Windows-Desktop. Sie laufen der Maus hinterher, spielen, fressen, schlafen, kuscheln miteinander und sitzen gern auf der Taskleiste.
+Bis zu drei kleine Katzen für deinen Windows-Desktop. Sie leben auf der Taskleiste, spielen, fressen, schlafen, kuscheln miteinander und laufen auf Wunsch der Maus hinterher.
 
 ## Installieren
 
