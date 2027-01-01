@@ -20,6 +20,7 @@ Du brauchst Windows 10 oder 11 (64 Bit), sonst nichts. Administratorrechte sind 
 - **Aufräumen:** Zieh die Sachen an den Rand mit den Laschen, dort geht der Schrank von selbst auf. Loslassen, und sie hüpfen an ihren Platz. Oder klick im Schrank auf den leeren Platz. Wird ein Schrank voll, blätterst du mit Mausrad oder Pfeilen.
 - **Zeit:** Im Zeit-Fach stellst du Wecker, Erinnerungen und eine Fokus-Uhr. Ist es so weit, klingelt eine Katze mit ihrem Glöckchen.
 - **Von allein:** Sie klettert auf Fenster, bringt kleine Geschenke, tanzt zur Musik und jagt Papier, wenn du etwas in den Papierkorb wirfst. Das alles kannst du in den Einstellungen einzeln abschalten.
+- **Zu zweit und zu dritt:** Mehrere Katzen spielen Verstecken, Ball und Tauziehen, tuscheln, tanzen um die Wette und schlafen auf einem Haufen. Je verspielter du sie einstellst, desto öfter.
 - **In den Einstellungen:** wie ruhig oder verspielt sie ist, ob sie der Maus folgt, auf deine Klicks haut und mitzieht, wenn du etwas ziehst. Dort ziehen auch weitere Katzen ein.
 - **Symbol unten rechts bei der Uhr:** Pause und Beenden, falls du das Menü ausgeblendet hast.
 
