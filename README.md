@@ -17,7 +17,7 @@ Du brauchst Windows 10 oder 11 (64 Bit), sonst nichts. Administratorrechte sind 
 - **Katze anfassen:** Fahr mit gedrückter Maustaste auf ihr hin und her, dann streichelst du sie. Ziehst du sie weg, hebst du sie hoch.
 - **Wie geht es ihr?** Halt die Maus kurz still auf sie, dann siehst du Laune, Hunger und Durst. Leckerli, Näpfe, Spielen und Streicheln helfen. Anzeige und Gefühle lassen sich abschalten.
 - **Anziehen:** Mütze, Brille oder Pulli im Kleiderschrank anklicken oder auf die Katze ziehen, auch auf ihr Spiegelbild. Noch ein Klick zieht sie wieder aus.
-- **Aufräumen:** Zieh die Sachen an den Rand mit den Laschen, dort geht der Schrank von selbst auf. Loslassen, und sie hüpfen an ihren Platz. Oder klick im Schrank auf den leeren Platz.
+- **Aufräumen:** Zieh die Sachen an den Rand mit den Laschen, dort geht der Schrank von selbst auf. Loslassen, und sie hüpfen an ihren Platz. Oder klick im Schrank auf den leeren Platz. Wird ein Schrank voll, blätterst du mit Mausrad oder Pfeilen.
 - **Zeit:** Im Zeit-Fach stellst du Wecker, Erinnerungen und eine Fokus-Uhr. Ist es so weit, klingelt eine Katze mit ihrem Glöckchen.
 - **Von allein:** Sie klettert auf Fenster, bringt kleine Geschenke, tanzt zur Musik und jagt Papier, wenn du etwas in den Papierkorb wirfst. Das alles kannst du in den Einstellungen einzeln abschalten.
 - **In den Einstellungen:** wie ruhig oder verspielt sie ist, ob sie der Maus folgt, auf deine Klicks haut und mitzieht, wenn du etwas ziehst. Dort ziehen auch weitere Katzen ein.
