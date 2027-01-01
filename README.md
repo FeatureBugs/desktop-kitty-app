@@ -13,10 +13,10 @@ Du brauchst Windows 10 oder 11 (64 Bit), sonst nichts. Administratorrechte sind 
 
 ## Bedienen
 
-- **Maus an die kleine Lasche am Bildschirmrand:** Hier ist alles drin: Kissen, Karton, Näpfe, Leckerli, Spielzeug und der Kleiderschrank, das Menü jeder Katze, die Einstellungen (Zahnrad) und Beenden.
+- **Drei Laschen am Bildschirmrand:** Der Kleiderbügel öffnet den Kleiderschrank, der Ball den Spielzeugschrank mit Kissen, Karton, Näpfen und Spielzeug. Hinter der Pfote sind das Menü jeder Katze, die Zeit, die Einstellungen (Zahnrad) und Beenden. Einfach die Maus darauf halten. Ziehst du an einer Lasche, wandern alle drei an eine andere Stelle oder an den anderen Rand.
 - **Katze anfassen:** streicheln, hochheben und werfen.
-- **Anziehen:** Mütze, Brille oder Pulli im Kleiderschrank anklicken oder auf die Katze ziehen. Noch ein Klick zieht sie wieder aus.
-- **Zurückholen:** Was draußen liegt, räumt ein zweiter Klick im Menü wieder weg.
+- **Anziehen:** Mütze, Brille oder Pulli im Kleiderschrank anklicken oder auf die Katze ziehen, auch auf ihr Spiegelbild. Noch ein Klick zieht sie wieder aus.
+- **Aufräumen:** Zieh die Sachen an den Rand mit den Laschen, dort geht der Schrank von selbst auf. Loslassen, und sie hüpfen an ihren Platz. Oder klick im Schrank auf den leeren Platz.
 - **Zeit:** Im Zeit-Fach stellst du Wecker, Erinnerungen und eine Fokus-Uhr. Ist es so weit, klingelt eine Katze mit ihrem Glöckchen.
 - **Von allein:** Sie klettert auf Fenster, bringt kleine Geschenke, wippt zur Musik und jagt Papier, wenn du etwas in den Papierkorb wirfst. Das alles kannst du in den Einstellungen einzeln abschalten.
 - **In den Einstellungen:** ob sie der Maus folgt, auf deine Klicks haut und mitzieht, wenn du etwas ziehst. Dort ziehen auch weitere Katzen ein.
