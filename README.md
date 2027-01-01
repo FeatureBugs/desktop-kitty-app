@@ -14,10 +14,11 @@ Du brauchst Windows 10 oder 11 (64 Bit), sonst nichts. Administratorrechte sind 
 ## Bedienen
 
 - **Einführung:** Beim ersten Start zeigt dir deine Katze alles Wichtige, Überspringen geht jederzeit. In den Einstellungen kannst du sie mit „Einführung ansehen“ noch einmal starten. Dort schaltest du auch ein, dass sie dir ab und zu einen Tipp gibt.
-- **Drei Laschen am Bildschirmrand:** Der Kleiderbügel öffnet den Kleiderschrank, der Ball den Spielzeugschrank mit Kissen, Karton, Näpfen und Spielzeug. Hinter der Pfote sind das Menü jeder Katze, die Zeit, die Einstellungen (Zahnrad) und Beenden. Einfach die Maus darauf halten. Ziehst du an einer Lasche, wandern alle drei an eine andere Stelle oder an den anderen Rand.
+- **Drei Laschen am Bildschirmrand:** Der Kleiderbügel öffnet den Kleiderschrank, der Ball den Spielzeugschrank mit Kissen, Karton, Näpfen, Tunnel, Laufrad, Badewanne und Spielzeug. Hinter der Pfote sind das Menü jeder Katze, die Zeit, die Einstellungen (Zahnrad) und Beenden. Einfach die Maus darauf halten. Ziehst du an einer Lasche, wandern alle drei an eine andere Stelle oder an den anderen Rand.
 - **Katze anfassen:** Fahr mit gedrückter Maustaste auf ihr hin und her, dann streichelst du sie. Ziehst du sie weg, hebst du sie hoch.
 - **Wie geht es ihr?** Halt die Maus kurz still auf sie, dann siehst du Laune, Hunger und Durst. Leckerli, Näpfe, Spielen und Streicheln helfen. Anzeige und Gefühle lassen sich abschalten.
 - **Anziehen:** Mütze, Brille oder Pulli im Kleiderschrank anklicken oder auf die Katze ziehen, auch auf ihr Spiegelbild. Noch ein Klick zieht sie wieder aus.
+- **Baden:** Stell die Badewanne hin und setz eine Katze hinein. Mit der Bürste schäumst du sie ein, mit der Brause spülst du sie ab. Dann hüpft sie heraus und schüttelt sich trocken.
 - **Aufräumen:** Zieh die Sachen an den Rand mit den Laschen, dort geht der Schrank von selbst auf. Loslassen, und sie hüpfen an ihren Platz. Oder klick im Schrank auf den leeren Platz. Wird ein Schrank voll, blätterst du mit Mausrad oder Pfeilen.
 - **Zeit:** Im Zeit-Fach stellst du Wecker, Erinnerungen und eine Fokus-Uhr. Ist es so weit, klingelt eine Katze mit ihrem Glöckchen.
 - **Von allein:** Sie klettert auf Fenster, bringt kleine Geschenke, tanzt zur Musik und jagt Papier, wenn du etwas in den Papierkorb wirfst. Das alles kannst du in den Einstellungen einzeln abschalten.
